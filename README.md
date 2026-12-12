@@ -6,7 +6,7 @@
 
 ## 🦓 About Me
 
-<p align="center"> Asanka is a Software Engineer with more than three years of experience in the industry. Graduate from SLTC Research University, Asanka specializes in Electronics and Telecommunication Engineering. This is fuelled by a passion for all things electronics and experience in firmware development, hardware design and IoT integrations. The experience provides Asanka with a keen sense of managing projects, optimizing hardware designs and writing memory-safe code. </br></br>👋 <i> Hi, I don't work at Zebra anymore! Please check out my <a href="http://github.asankasovis.com">main GitHub</a> for up to date details. </i> 😊 </p>
+<p align="center"> Asanka is a Software Engineer with more than three years of experience in the industry. Graduate from SLTC Research University, Asanka specializes in Electronics and Telecommunication Engineering. This is fuelled by a passion for all things electronics and experience in firmware development, hardware design and IoT integrations. The experience provides Asanka with a keen sense of managing projects, optimizing hardware designs and writing memory-safe code. </br> </br> ⚠️&emsp;&emsp;&emsp;&emsp;⚠️&emsp;&emsp;&emsp;&emsp;⚠️&emsp;&emsp;&emsp;&emsp;⚠️&emsp;&emsp;&emsp;&emsp;⚠️ </br> 👋 <i> Hi, I don't work at Zebra anymore! Please check out my <a href="http://github.asankasovis.com">main GitHub</a> for up to date details. </i> 😊 </br> ⚠️&emsp;&emsp;&emsp;&emsp;⚠️&emsp;&emsp;&emsp;&emsp;⚠️&emsp;&emsp;&emsp;&emsp;⚠️&emsp;&emsp;&emsp;&emsp;⚠️ </p>
 
 </br>
 
