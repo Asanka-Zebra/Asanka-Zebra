@@ -6,13 +6,13 @@
 
 ## 🦓 About Me
 
-<p align="center"> Asanka is a Software Engineer with one year of experience in the industry. Graduate from SLTC Research University, Asanka specializes in Electronics and Telecommunication Engineering. This is fuelled by a passion for all things electronics and experience in firmware development, hardware design and IoT integrations. The experience provides Asanka with a keen sense of managing projects, optimizing hardware designs and writing memory-safe code. </p>
+<p align="center"> Asanka is a Software Engineer with more than three years of experience in the industry. Graduate from SLTC Research University, Asanka specializes in Electronics and Telecommunication Engineering. This is fuelled by a passion for all things electronics and experience in firmware development, hardware design and IoT integrations. The experience provides Asanka with a keen sense of managing projects, optimizing hardware designs and writing memory-safe code. </br></br>👋 <i> Hi, I don't work at Zebra anymore! Please check out my <a href="http://github.asankasovis.com">main GitHub</a> for up to date details. </i> 😊 </p>
 
 </br>
 
 **Skills:** ⚡ Electronic Engineering | 📟 FPGA and HDL | 💿 Firmware Development | 🖥️ Hardware Design | 💾 Scripting
 
-- 🦓 Working as a Software Engineer at [Zebra Technologies](https://www.zebra.com/)
+- 🦓 Worked as a Software Engineer at [Zebra Technologies](https://www.zebra.com/)
 - 🎓 Graduate in BSc. in Engineering in Electrical, Electronic and Telecommunication at [SLTC Research University](https://sltc.ac.lk/)
 - 🌃 Co-creator of [Project Almanac](http://www.projectalmanac.org/)
 - 💿 An avid C/C++ and Rust firmware development
@@ -29,4 +29,4 @@ To know more about me, visit my website at [asankasovis.com](https://www.asankas
 
 [<p align="center"><img src='./.sources/web.svg' alt='web' height='28'>](https://www.asankasovis.com)  [<img src='./.sources/linkedin.svg' alt='linkedin' height='30'>](http://linkedin.asankasovis.com)  [<img src='./.sources/youtube.svg' alt='youTube' height='30'>](http://youtube.asankasovis.com)     [<img src='./.sources/hashnode.png' alt='hashnode' height='28'>](https://blog.asankasovis.com)     [<img src='./.sources/blog.svg' alt='blog' height='28'>](https://asanka-sovis.blogspot.com/)     [<img src='./.sources/twitter.svg' alt='twitter' height='30'>](http://twitter.asankasovis.com)     [<img src='./.sources/github.svg' alt='github' height='28'>](http://github.asankasovis.com)
 
-<p align="center">© 2025, Asanka Sovis </p> 
+<p align="center">© 2026, Asanka Sovis </p> 
